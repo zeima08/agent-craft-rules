@@ -1,0 +1,26 @@
+"""Shared CSV schema for evaluation results."""
+
+FIELDNAMES = [
+    "run_id",
+    "session_id",
+    "task_id",
+    "arm",
+    "model",
+    "rule_words",
+    "started_at",
+    "duration_s",
+    "llm_calls",
+    "input_tokens",
+    "output_tokens",
+    "cache_read_tokens",
+    "cache_write_tokens",
+    "total_tokens",
+    "visible_tests_pass",
+    "hidden_tests_pass",
+    "mutation_score",
+    "acceptance_pass",
+    "regressions",
+    "scope_violation",
+    "human_interventions",
+    "notes",
+]

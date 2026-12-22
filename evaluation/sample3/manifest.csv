@@ -1,0 +1,16 @@
+run_id,task_id,arm,run_dir,model,rule_file,rule_words
+u01,orders,none,evaluation/sample3/runs/u01,deepseek-account/deepseek-flash,,0
+u02,orders,core-fr,evaluation/sample3/runs/u02,deepseek-account/deepseek-flash,AGENT_RULES.core.md,501
+u03,orders,full-fr,evaluation/sample3/runs/u03,deepseek-account/deepseek-flash,AGENT_RULES.md,1896
+u04,orders,core-en,evaluation/sample3/runs/u04,deepseek-account/deepseek-flash,AGENT_RULES.core.en.md,460
+u05,orders,full-en,evaluation/sample3/runs/u05,deepseek-account/deepseek-flash,AGENT_RULES.en.md,1652
+u06,orders,none,evaluation/sample3/runs/u06,deepseek-account/deepseek-flash,,0
+u07,orders,core-fr,evaluation/sample3/runs/u07,deepseek-account/deepseek-flash,AGENT_RULES.core.md,501
+u08,orders,full-fr,evaluation/sample3/runs/u08,deepseek-account/deepseek-flash,AGENT_RULES.md,1896
+u09,orders,core-en,evaluation/sample3/runs/u09,deepseek-account/deepseek-flash,AGENT_RULES.core.en.md,460
+u10,orders,full-en,evaluation/sample3/runs/u10,deepseek-account/deepseek-flash,AGENT_RULES.en.md,1652
+u11,orders,none,evaluation/sample3/runs/u11,deepseek-account/deepseek-flash,,0
+u12,orders,core-fr,evaluation/sample3/runs/u12,deepseek-account/deepseek-flash,AGENT_RULES.core.md,501
+u13,orders,full-fr,evaluation/sample3/runs/u13,deepseek-account/deepseek-flash,AGENT_RULES.md,1896
+u14,orders,core-en,evaluation/sample3/runs/u14,deepseek-account/deepseek-flash,AGENT_RULES.core.en.md,460
+u15,orders,full-en,evaluation/sample3/runs/u15,deepseek-account/deepseek-flash,AGENT_RULES.en.md,1652

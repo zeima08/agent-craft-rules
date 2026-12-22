@@ -1,0 +1,10 @@
+run_id,task_id,arm,run_dir,model,rule_file,rule_words
+r01,duration,none,evaluation/pilot/runs/r01,deepseek-account/deepseek-flash,,0
+r02,duration,core,evaluation/pilot/runs/r02,deepseek-account/deepseek-flash,AGENT_RULES.core.md,496
+r03,duration,full,evaluation/pilot/runs/r03,deepseek-account/deepseek-flash,AGENT_RULES.md,1896
+r04,pricing,none,evaluation/pilot/runs/r04,deepseek-account/deepseek-flash,,0
+r05,pricing,core,evaluation/pilot/runs/r05,deepseek-account/deepseek-flash,AGENT_RULES.core.md,496
+r06,pricing,full,evaluation/pilot/runs/r06,deepseek-account/deepseek-flash,AGENT_RULES.md,1896
+r07,discount,none,evaluation/pilot/runs/r07,deepseek-account/deepseek-flash,,0
+r08,discount,core,evaluation/pilot/runs/r08,deepseek-account/deepseek-flash,AGENT_RULES.core.md,496
+r09,discount,full,evaluation/pilot/runs/r09,deepseek-account/deepseek-flash,AGENT_RULES.md,1896
