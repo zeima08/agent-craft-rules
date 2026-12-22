@@ -103,13 +103,6 @@ De même, « commencer avec rien » signifie éviter d’ajouter trop tôt des o
 
 Simplicité et place pour l’évolution : les règles rejettent les fonctionnalités spéculatives, mais l’article « First Principles » de Clean Code présente YAGNI comme une invitation à évaluer le coût de la flexibilité, pas comme une interdiction de faire de la place à une croissance réelle et documentée. Les règles conservent la simplicité tout en autorisant une structure pour une variation comprise et proche. [20]
 
-### Périmètre et limites de la recherche
-
-- L’autrice est **Lauren Tan**, qui publie sous [`@poteto`](https://x.com/poteto), et non « Lauren Tran ». J’ai consulté plusieurs publications publiques de son compte X et la page/transcription de l’exposé AI Engineer. [22][5] L’outil `xurl` n’était pas disponible; j’ai donc utilisé des liens directs vers des publications publiques et leur contenu indexé. Ce n’est pas une exportation exhaustive de sa chronologie.
-- Pour Robert C. Martin, j’ai consulté les articles publics InformIT utilisés ici (« What Is Clean Code? », « Keeping the Code Clean », « First Principles ») et les extraits accessibles de l’éditeur pour la deuxième édition de *Clean Code*. Je n’ai pas lu l’intégralité des livres payants; les règles ne prétendent pas résumer tous les chapitres.
-- La deuxième édition comprend un chapitre sur l’IA/les LLM et la programmation par prompt. L’extrait accessible n’a pas servi à inventer des règles détaillées sur l’IA au-delà des informations publiées sur ce chapitre. [17]
-- Le chapitre 18, « Simple Design », est attribué à Kent Beck dans l’extrait éditeur. Ses conseils sont signalés comme une contribution incluse dans *Clean Code*, et non attribués à tort à Uncle Bob. [18]
-- Les citations documentent les idées et leur provenance; les consignes concrètes sont une synthèse rédigée pour des agents. Les compromis retenus entre les sources sont expliqués dans ce README.
 
 ## Sources
 
