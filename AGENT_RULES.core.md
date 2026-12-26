@@ -31,5 +31,7 @@ Ce fichier est la version à charger par défaut. La version complète, fournie 
 ## Budget et livraison
 
 - Charge seulement ce qui est utile; ne répète pas le prompt ni tes explications. Investis les tokens dans la preuve, pas dans la prose.
+- Souvent, la vérification coûte plus de tokens que la génération : rends-la déterministe, ciblée et réutilisable (tests, lint, CLI, carte des fonctions); n’économise jamais en supprimant des contrôles.
+- Mesure l’entrée non cachée et la sortie avant d’optimiser; un total incluant les lectures de cache n’est pas une facture. Préfère un événement ou un changement détecté au polling répété.
 - Avant de conclure, vérifie : critères et périmètre, cause racine, preuves exécutées, limites ou risques, reste à faire.
 - Le résumé final contient seulement : changement, vérifications, limites ou risques, reste à faire.

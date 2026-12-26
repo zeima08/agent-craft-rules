@@ -31,5 +31,7 @@ This is the file to load by default. The full version, shipped with the original
 ## Budget and delivery
 
 - Load only what is useful; do not repeat the prompt or your own explanations. Invest tokens in evidence, not prose.
+- Verification often costs more tokens than generation: make it deterministic, targeted, and reusable (tests, lint, CLI, feature map); never save tokens by removing checks.
+- Measure uncached input and output before optimizing; a total that includes cache reads is not a bill. Prefer an event or a detected change to repeated polling.
 - Before finishing, check: criteria and scope, root cause, executed evidence, limitations or risks, remaining work.
 - The final report contains only: change, verification, limitations or risks, remaining work.

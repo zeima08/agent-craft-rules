@@ -89,6 +89,10 @@ Do not fix the same mistake by adding more paragraphs to a prompt. Remove the wo
 - Use tools to gather facts; prefer a reproducible diagnosis to a long narrative of reasoning.
 - Keep persistent rules short, specific, and useful each time they load. Do not add a universal rule for a one-off mistake.
 - Invest the budget in evidence: tests, captures, traces. Save tokens on repetitive prose, not on verification.
+- Verification often costs more tokens than generation—a report cited by Lauren Tan puts verification at roughly 70% of daily tokens versus 20–30% for creating patches: make it mechanical, targeted, and reusable (tests, lint, CLI, feature map) instead of redoing it each turn. Never cut checks to save tokens.
+- Measure where the tokens go before optimizing: separate uncached input, output, and cache reads; a total that includes cache reads is not a bill.
+- Prefer an event or a detected change to repeated polling; do not wake the agent to discover there is nothing to do.
+- Keep long-lived state out of the context (file, skill, memory), and reset threads that have grown too long; a reusable script or tool costs less than re-deriving the same procedure.
 
 ## 9. Delivery checklist
 

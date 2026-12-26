@@ -89,6 +89,10 @@ Ne corrige pas la même erreur en ajoutant sans cesse des paragraphes à un prom
 - Utilise les outils pour collecter des faits; préfère un diagnostic reproductible à un long raisonnement narratif.
 - Garde les règles permanentes courtes, spécifiques et utiles à chaque chargement. Évite d’ajouter une règle universelle pour une erreur ponctuelle.
 - Investis le budget dans la preuve: tests, captures, traces. Économise sur la prose répétitive, pas sur la vérification.
+- Souvent, la vérification coûte plus de tokens que la génération — un rapport cité par Lauren Tan situe la vérification vers 70 % des tokens quotidiens contre 20 à 30 % pour la création : rends-la mécanique, ciblée et réutilisable (tests, lint, CLI, carte des fonctions) au lieu de la refaire à chaque tour. Ne réduis jamais les contrôles pour économiser.
+- Mesure où passent les tokens avant d’optimiser : distingue entrée non cachée, sortie et lectures de cache; un total incluant le cache n’est pas une facture.
+- Préfère un événement ou un changement détecté au polling répété; ne réveille pas l’agent pour constater qu’il n’y a rien à faire.
+- Persiste l’état long hors du contexte (fichier, skill, mémoire) et réinitialise les fils devenus trop longs; un script ou un outil réutilisable coûte moins cher que re-dériver la même procédure.
 
 ## 9. Contrôle de livraison
 
